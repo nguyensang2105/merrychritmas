@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Merry Christmas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="c" aria-label="Cây thông Noel bằng hạt sáng"></canvas>
+    <button class="hit" id="gb" aria-label="Mở hộp quà" hidden></button>
+    <button class="hit" id="sb" aria-label="Người tuyết" hidden></button>
+    <button class="hit" id="nb" aria-label="Ông già Noel"></button>
+    <div id="ho" role="status"></div>
+    <button id="re" hidden>Xem lại</button>
+    <div id="say" role="status">ngủ đi con lợn hehe</div>
+    <div id="veil">
+        <div id="card" role="dialog" aria-modal="true">
+            <button id="x" aria-label="Đóng">×</button>
+            <h1>Merry Christmas</h1>
+            <p class="to">GỬI: mấy  chị</p>
+            <h2>Giáng Sinh An Lành!</h2>
+            <p class="wish">Mong mùa đông này, yêu thương và may mắn luôn bên , dù tương lai có ra sao, chỉ cần 1 chồn
+             là đủ.</p>
+        </div>
+    </div>
+    <audio id="bgm" src="jingeerbell.mp3" loop preload="auto"></audio>
+    <script src="script.js"></script>
+</body>
+
+</html>
